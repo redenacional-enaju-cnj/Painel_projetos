@@ -1,6 +1,6 @@
 {
   "title": "ENAJU • Painel único",
-  "as_of": "2026-11-26",
+  "as_of": "2026-11-30",
   "timezone": "America/Sao_Paulo",
   "coverage": "14 frentes de carteira principal após validação do coordenador em 13/11/2026; backlog e itens excluídos mantidos separados para rastreabilidade. Percentuais continuam não homologados.",
   "sources": [
@@ -192,6 +192,13 @@
       "date": "2026-11-26",
       "type": "Informe fornecido pela coordenação",
       "note": "Informa a assinatura e o envio dos despachos de 02704/2026 e 21997/2026, o ISBN na ficha do diagnóstico, uma questão editorial dos Cadernos sem decisão de adiamento e o cronograma do novo SEI 24582/2026. Parte do informe repete registros de 25/11."
+    },
+    {
+      "id": "S28",
+      "title": "Atualização de processos de reestruturação da ENAJU",
+      "date": "2026-11-30",
+      "type": "Informe fornecido pela coordenação",
+      "note": "Seis processos incorporados ao acompanhamento; registro adicional sobre capacidade da DIMM no ENAJU Tech; data do pedido de publicação do diagnóstico explicitada. Demais situações reiteradas. Síntese administrativa, sem transcrição de peças internas."
     }
   ],
   "projects": [
@@ -208,8 +215,8 @@
       "owner_display": "Igor · Danielly",
       "owner": "Igor Caires Machado; Danielly dos Santos Queiros",
       "historical_status": "Proposta / implantação relatada",
-      "last_report": "Em 25/11, registrado o informe de aprovação do projeto pelo ECP e seu encaminhamento à SEP em 12/11. Minuta do Comitê ajustada e encaminhada em 05/11. Quatro assinaturas da ata informadas.",
-      "next_action": "Acompanhar a manifestação da SEP sobre o Programa ENAJU, a análise da minuta ajustada do Comitê e os encaminhamentos da ata do Conselho Superior.",
+      "last_report": "ECP aprovou o projeto e encaminhou à SEP em 12/11; minuta do Comitê ajustada em 05/11 e quatro assinaturas da ata informadas. NGPJ registrou o Conselho Superior no Painel de Colegiados. SG e GPR solicitaram minuta de ato sobre contratação e pró-labore; situação do SEI específico de GECC não informada.",
+      "next_action": "Consolidar proposta normativa de colaboradores educacionais, articulando os três processos relacionados; acompanhar a SEP, a DIGN e os encaminhamentos do Conselho Superior.",
       "target_date": "2026-12-31",
       "target_kind": "Proposto",
       "source_ids": [
@@ -217,17 +224,22 @@
         "S05",
         "S09",
         "S19",
-        "S26"
+        "S26",
+        "S28"
       ],
       "sei": [
         "20736/2026",
         "20608/2026",
-        "21372/2026"
+        "21372/2026",
+        "16934/2025",
+        "04564/2026",
+        "20659/2026",
+        "03347/2026"
       ],
       "scope": "Governança e normativos ENAJU: Conselho Superior, Comitê Executivo, instruções normativas, papéis, fluxos e acompanhamento de processos SEI.",
       "note": "Não confundir minuta, assinatura parcial, envio e publicação. Atualização SEI de 13/11/2026: 20736/2026 — Minuta encaminhada à DIGN. Atualização SEI de 13/11/2026: 20608/2026 — Assinaturas registradas. Informe da coordenação em 13/11/2026: Comitê Executivo na DIGN (20736/2026); ata Conselho Superior na ENAJU/DG (20608/2026).",
-      "last_source_date": "2026-11-25",
-      "checked_at": "2026-11-25",
+      "last_source_date": "2026-11-30",
+      "checked_at": "2026-11-30",
       "target_label": "Horizonte proposto",
       "horizon_display": "Horizonte proposto: 12/2026",
       "target_note": "Previsão de planejamento; não corresponde a prazo confirmado do próximo marco.",
@@ -252,20 +264,24 @@
       "owner_display": "Dr. Daniel · Fábio",
       "owner": "Dr. Daniel; Fábio",
       "historical_status": "Proposta",
-      "last_report": "Reunião institucional a agendar; data será verificada pelo coordenador no WhatsApp.",
-      "next_action": "Confirmar pelo WhatsApp a próxima data da reunião com gabinete do conselheiro Paulo Régis, Dr. Daniel e Fábio.",
+      "last_report": "NGPJ registrou o Plano de Ação no Sistema PJNP. SEP anuiu à indicação do supervisor da Política para coordenar o GT de revisão da Resolução 192/2014 e encaminhou ao conselheiro em 24/11.",
+      "next_action": "Manter Plano de Ação atualizado junto ao NGPJ, cadastrar iniciativas e produtos no Sistema PJNP e acompanhar a manifestação do conselheiro sobre a coordenação do GT.",
       "target_date": null,
       "target_kind": "Proposto",
       "source_ids": [
         "S01",
         "S02",
-        "S19"
+        "S19",
+        "S28"
       ],
-      "sei": [],
+      "sei": [
+        "06504/2023",
+        "02533/2026"
+      ],
       "scope": "Revisão da Política, nota técnica, consulta, encaminhamento; articulação com DIPJ.",
       "note": "Data não confirmada; não lançar compromisso firme até confirmação.",
-      "last_source_date": "2026-11-13",
-      "checked_at": "2026-11-13",
+      "last_source_date": "2026-11-30",
+      "checked_at": "2026-11-30",
       "target_label": "Horizonte proposto",
       "horizon_display": "Fev–mar/2027 · a conciliar",
       "target_note": "Previsão de planejamento; não corresponde a prazo confirmado do próximo marco.",
@@ -410,8 +426,8 @@
       "owner_display": "Igor · Isley · Igor Guimarães",
       "owner": "Igor Caires Machado; Isley; Igor Guimarães",
       "historical_status": "Trâmite / desenvolvimento relatado",
-      "last_report": "Informe de 25/11: DTI favorável, com encaminhamentos para consolidar o projeto. Área de Áudio e Vídeo favorável em 10/11, com ressalva de capacidade e pedido de especificações.",
-      "next_action": "Consolidar versão única, requisitos negociais priorizados, responsável pelo produto e especificações audiovisuais. Acompanhar diagnóstico do DTI, revisão do cronograma e orçamento e formalização do plano de trabalho conjunto. Reunião recorrente às quartas-feiras, às 15h (Brasília).",
+      "last_report": "DTI favorável com cinco encaminhamentos. Áudio e Vídeo favorável com ressalvas em 10/11. DIMM favorável, sem disponibilidade para dedicação exclusiva ou atendimento em escala; data não informada.",
+      "next_action": "Consolidar versão única, requisitos priorizados, responsável pelo produto e especificações audiovisuais; pactuar capacidade de produção; acompanhar diagnóstico do DTI, revisão de cronograma e orçamento e formalização do plano conjunto. Reuniões às quartas, às 15h.",
       "target_date": null,
       "target_kind": "Proposto",
       "source_ids": [
@@ -421,15 +437,16 @@
         "S01",
         "S19",
         "S24",
-        "S26"
+        "S26",
+        "S28"
       ],
       "sei": [
         "20650/2026"
       ],
       "scope": "O TAP E3.1 define formação tecnológica/digital, trilhas, parceiros e oferta piloto. O formulário F4 define requisitos educacionais e encaminhamento à DTI para modernização da gestão. Conciliar os instrumentos; plataforma, HUB e painéis são entregas tecnológicas associadas, mantidas em P06/P13/P12.",
       "note": "Reunião semanal às quartas-feiras, às 15h (Brasília). A próxima ocorrência após a confirmação de 23/11 é 25/11/2026. 'PGP do SCP' foi mantido conforme expressão do coordenador, sem expandir siglas. Atualização SEI de 13/11/2026: 20650/2026 — DTI favorável com encaminhamentos. Informe da coordenação em 13/11/2026: ENAJU Tech no DTI (20650/2026), com requisitos e plano técnico a consolidar.",
-      "last_source_date": "2026-11-25",
-      "checked_at": "2026-11-25",
+      "last_source_date": "2026-11-30",
+      "checked_at": "2026-11-30",
       "target_label": "Horizonte proposto",
       "horizon_display": "Escopo e prazo a conciliar",
       "target_note": "TAP: out/2026–jun/2027, formação tecnológica. Formulário: até dez/2027, requisitos e encaminhamento à DTI. Escopo/prazo não reconciliados.",
@@ -616,22 +633,23 @@
       "owner_display": "Alana · Jan",
       "owner": "Alana Oliveira Viana",
       "historical_status": "Em andamento no plano",
-      "last_report": "Despacho solicitando aplicação da ficha catalográfica e publicação do Diagnóstico das Escolas assinado e enviado (02704/2026). O ISBN consta na ficha. Publicação ainda não confirmada.",
-      "next_action": "Acompanhar a aplicação da ficha e a publicação pela SCS (02704/2026). Manter as ressalvas metodológicas na divulgação e não inferir total nacional de cursos e certificados a partir de bases inconsistentes.",
+      "last_report": "Presidência autorizou; despacho de aplicação da ficha catalográfica e publicação enviado à SCS em 26/11, com ISBN registrado conforme informe anterior. Publicação não confirmada.",
+      "next_action": "Acompanhar aplicação da ficha e publicação pela SCS, preservando as ressalvas metodológicas do diagnóstico e registrando o link apenas após disponibilização.",
       "target_date": "2027-12-31",
       "target_kind": "Proposto",
       "source_ids": [
         "S02",
         "S26",
-        "S27"
+        "S27",
+        "S28"
       ],
       "sei": [
         "02704/2026"
       ],
       "scope": "Conteúdos, direitos de reutilização, compartilhamento e integração ao catálogo/HUB. HUB de conteúdos E2.5 é entrega tecnológica associada, distinta da rotina de curadoria.",
       "note": "Frente operacional pode originar projetos de implantação; rotina de manutenção não vira projeto automaticamente. Atualização SEI de 13/11/2026: 02704/2026 — Aguardando retorno de aprovação. Informe da coordenação em 13/11/2026: Diagnóstico autorizado pela Presidência; seguir à COIN para ficha/ISBN (02704/2026).",
-      "last_source_date": "2026-11-26",
-      "checked_at": "2026-11-26",
+      "last_source_date": "2026-11-30",
+      "checked_at": "2026-11-30",
       "target_label": "Horizonte proposto",
       "horizon_display": "Horizonte proposto: 12/2027",
       "target_note": "Previsão de planejamento; não corresponde a prazo confirmado do próximo marco.",
@@ -847,10 +865,10 @@
       "id": "R04",
       "sei": "20650/2026",
       "project_id": "P07",
-      "action": "ENAJU: consolidar a versão única conforme apontamento da COAG, priorizar requisitos negociais e designar o responsável pelo produto. DTI: designar ponto focal e arquiteto de referência e, após receber os requisitos, elaborar diagnóstico e estimativa de esforço. ENAJU e DTI: revisar cronograma e orçamento conforme o plano de execução e a priorização no Portfólio de TIC e formalizar o plano de trabalho conjunto. Para dimensionar a capacidade audiovisual, detalhar duração, formato, complexidade, frequência de gravação, infraestrutura e prazos de entrega.",
-      "last_report": "DTI favorável; Área de Áudio e Vídeo favorável com ressalvas.",
+      "action": "ENAJU: consolidar a versão única conforme apontamento da COAG, priorizar requisitos negociais e designar o responsável pelo produto. DTI: designar ponto focal e arquiteto de referência e, após receber os requisitos, elaborar diagnóstico e estimativa de esforço. ENAJU e DTI: revisar cronograma e orçamento conforme o plano de execução e a priorização no Portfólio de TIC e formalizar o plano de trabalho conjunto. Para dimensionar a capacidade audiovisual, detalhar duração, formato, complexidade, frequência de gravação, infraestrutura e prazos de entrega. Considerar a indisponibilidade da DIMM para dedicação exclusiva ou atendimento em escala e pactuar capacidade de produção.",
+      "last_report": "DTI favorável; Áudio e Vídeo e DIMM com restrições de capacidade",
       "owner": "A confirmar",
-      "historical_date": "2026-11-25",
+      "historical_date": "2026-11-30",
       "due_date": null,
       "due_kind": "Não confirmado",
       "status_current": "Em execução",
@@ -860,10 +878,11 @@
         "S05",
         "S20",
         "S21",
-        "S26"
+        "S26",
+        "S28"
       ],
       "owner_basis": "Não identificado",
-      "evidence": "Informe de acompanhamento processual fornecido pela coordenação em 25/11/2026. Sem consulta direta ao SEI.",
+      "evidence": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
       "owner_suggested": "Igor · Isley · Igor Guimarães",
       "owner_assignment_basis": "Distribuição por frente; a validar"
     },
@@ -1572,6 +1591,132 @@
       ],
       "owner_basis": "Sem atribuição específica da ENAJU no levantamento recebido.",
       "evidence": "Atualização de acompanhamento compartilhada pela coordenação em 26/11/2026, sem consulta direta ao SEI."
+    },
+    {
+      "id": "R40",
+      "sei": "16934/2025",
+      "project_id": "P01",
+      "action": "Conferir o registro do Conselho Superior no Painel de Colegiados e manter os dados atualizados.",
+      "last_report": "Conselho Superior incluído no Painel de Colegiados",
+      "owner": "A confirmar",
+      "historical_date": "2026-11-30",
+      "due_date": null,
+      "due_kind": "Não confirmado",
+      "status_current": "Em execução",
+      "verified_current": true,
+      "priority": "Verificar",
+      "source_ids": [
+        "S28"
+      ],
+      "owner_basis": "Não identificado",
+      "evidence": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
+      "owner_suggested": "Igor · Danielly",
+      "owner_assignment_basis": "Distribuição por frente; a validar"
+    },
+    {
+      "id": "R41",
+      "sei": "06504/2023",
+      "project_id": "P02",
+      "action": "Enviar ao NGPJ o Plano de Ação sempre que houver alterações e cadastrar iniciativas e produtos no Sistema PJNP.",
+      "last_report": "Plano de Ação registrado no Sistema PJNP",
+      "owner": "A confirmar",
+      "historical_date": "2026-11-30",
+      "due_date": null,
+      "due_kind": "Não confirmado",
+      "status_current": "Em execução",
+      "verified_current": true,
+      "priority": "Verificar",
+      "source_ids": [
+        "S28"
+      ],
+      "owner_basis": "Não identificado",
+      "evidence": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
+      "owner_suggested": "Dr. Daniel · Fábio",
+      "owner_assignment_basis": "Distribuição por frente; a validar"
+    },
+    {
+      "id": "R42",
+      "sei": "02533/2026",
+      "project_id": "P02",
+      "action": "Acompanhar a manifestação do conselheiro supervisor sobre a coordenação do GT de revisão da Resolução CNJ nº 192/2014.",
+      "last_report": "SEP anuiu à proposta de coordenação do GT; encaminhamento ao supervisor da Política",
+      "owner": "A confirmar",
+      "historical_date": "2026-11-30",
+      "due_date": null,
+      "due_kind": "Não confirmado",
+      "status_current": "Em execução",
+      "verified_current": true,
+      "priority": "Verificar",
+      "source_ids": [
+        "S28"
+      ],
+      "owner_basis": "Não identificado",
+      "evidence": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
+      "owner_suggested": "Dr. Daniel · Fábio",
+      "owner_assignment_basis": "Distribuição por frente; a validar"
+    },
+    {
+      "id": "R43",
+      "sei": "04564/2026",
+      "project_id": "P01",
+      "action": "Consolidar a minuta disciplinadora da contratação de instrutores e do pró-labore, para posterior submissão à Presidência; articular com os SEIs 20659/2026 e 03347/2026.",
+      "last_report": "SG solicitou minuta de ato normativo à ENAJU",
+      "owner": "A confirmar",
+      "historical_date": "2026-11-30",
+      "due_date": null,
+      "due_kind": "Não confirmado",
+      "status_current": "Em execução",
+      "verified_current": true,
+      "priority": "Verificar",
+      "source_ids": [
+        "S28"
+      ],
+      "owner_basis": "Não identificado",
+      "evidence": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
+      "owner_suggested": "Igor · Danielly",
+      "owner_assignment_basis": "Distribuição por frente; a validar"
+    },
+    {
+      "id": "R44",
+      "sei": "20659/2026",
+      "project_id": "P01",
+      "action": "Verificar a movimentação e articular a disciplina da GECC e dos colaboradores educacionais com a proposta normativa integrada.",
+      "last_report": "Situação atual não informada",
+      "owner": "A confirmar",
+      "historical_date": "2026-11-30",
+      "due_date": null,
+      "due_kind": "Não confirmado",
+      "status_current": "A confirmar",
+      "verified_current": false,
+      "priority": "Verificar",
+      "source_ids": [
+        "S28"
+      ],
+      "owner_basis": "Não identificado",
+      "evidence": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
+      "owner_suggested": "Igor · Danielly",
+      "owner_assignment_basis": "Distribuição por frente; a validar"
+    },
+    {
+      "id": "R45",
+      "sei": "03347/2026",
+      "project_id": "P01",
+      "action": "Consolidar os antecedentes jurídicos e harmonizar a minuta com os SEIs 04564/2026 e 20659/2026; verificar o tratamento das demandas de pagamento.",
+      "last_report": "GPR solicitou minuta de ato normativo à ENAJU",
+      "owner": "A confirmar",
+      "historical_date": "2026-11-30",
+      "due_date": null,
+      "due_kind": "Não confirmado",
+      "status_current": "Em execução",
+      "verified_current": true,
+      "priority": "Verificar",
+      "source_ids": [
+        "S28"
+      ],
+      "owner_basis": "Não identificado",
+      "evidence": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
+      "owner_suggested": "Igor · Danielly",
+      "owner_assignment_basis": "Distribuição por frente; a validar"
     }
   ],
   "rules": {
@@ -1846,7 +1991,7 @@
     }
   ],
   "version": "1.0",
-  "last_review_date": "2026-11-26",
+  "last_review_date": "2026-11-30",
   "alert_history": [],
   "schema_version": "1.0",
   "repository": "redenacional-enaju-cnj/Painel_projetos",
@@ -1855,10 +2000,253 @@
     "note": "Revisar dados antes de disponibilizar o repositório ou GitHub Pages publicamente. Não publicar informações pessoais/sigilosas.",
     "progress": "Por padrão nulo até pactuação do denominador e aceite comprovado."
   },
-  "revision": 12,
-  "last_saved_at": "2026-11-26T16:54:48.657Z",
+  "revision": 13,
+  "last_saved_at": "2026-11-30T16:16:00.000Z",
   "last_saved_by": "Atualização sob solicitação da coordenação ENAJU",
   "audit_history": [
+    {
+      "id": "SEI-ATUALIZACAO-20261130",
+      "type": "atualizacao_sei",
+      "title": "Reestruturação, política de formação, colaboradores educacionais e capacidade ENAJU Tech",
+      "at": "2026-11-30T16:16:00.000Z",
+      "actor": "Atualização sob solicitação da coordenação ENAJU",
+      "evidence": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
+      "changes": [
+        {
+          "id": "SEI-15",
+          "number": "16934/2025",
+          "after": {
+            "status_current": "Conselho Superior incluído no Painel de Colegiados",
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "novo"
+          }
+        },
+        {
+          "id": "SEI-16",
+          "number": "06504/2023",
+          "after": {
+            "status_current": "Plano de Ação registrado no Sistema PJNP",
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "novo"
+          }
+        },
+        {
+          "id": "SEI-17",
+          "number": "02533/2026",
+          "after": {
+            "status_current": "SEP anuiu à proposta de coordenação do GT; encaminhamento ao supervisor da Política",
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "novo"
+          }
+        },
+        {
+          "id": "SEI-18",
+          "number": "04564/2026",
+          "after": {
+            "status_current": "SG solicitou minuta de ato normativo à ENAJU",
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "novo"
+          }
+        },
+        {
+          "id": "SEI-19",
+          "number": "20659/2026",
+          "after": {
+            "status_current": "Situação atual não informada",
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "novo"
+          }
+        },
+        {
+          "id": "SEI-20",
+          "number": "03347/2026",
+          "after": {
+            "status_current": "GPR solicitou minuta de ato normativo à ENAJU",
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "novo"
+          }
+        },
+        {
+          "id": "SEI-04",
+          "number": "20650/2026",
+          "before": {
+            "status_current": "DTI favorável; Área de Áudio e Vídeo favorável com ressalvas",
+            "awaiting": "ENAJU: consolidar a versão única conforme apontamento da COAG, priorizar requisitos negociais e designar o responsável pelo produto. DTI: designar ponto focal e arquiteto de referência e, após receber os requisitos, elaborar diagnóstico e estimativa de esforço. ENAJU e DTI: revisar cronograma e orçamento conforme o plano de execução e a priorização no Portfólio de TIC e formalizar o plano de trabalho conjunto. Para dimensionar a capacidade audiovisual, detalhar duração, formato, complexidade, frequência de gravação, infraestrutura e prazos de entrega.",
+            "last_report_received_date": "2026-11-25"
+          },
+          "after": {
+            "status_current": "DTI favorável; Áudio e Vídeo e DIMM com restrições de capacidade",
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "alterado"
+          }
+        },
+        {
+          "id": "SEI-05",
+          "number": "02704/2026",
+          "before": {
+            "status_current": "Despacho assinado e enviado, com ISBN na ficha catalográfica",
+            "last_movement_date": null
+          },
+          "after": {
+            "status_current": "Despacho assinado e enviado, com ISBN na ficha catalográfica",
+            "last_movement_date": "2026-11-26",
+            "update_kind": "alterado"
+          }
+        },
+        {
+          "id": "SEI-12",
+          "number": "21372/2026",
+          "after": {
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "reiterado_sem_nova_movimentacao"
+          }
+        },
+        {
+          "id": "SEI-01",
+          "number": "21240/2026",
+          "after": {
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "reiterado_sem_nova_movimentacao"
+          }
+        },
+        {
+          "id": "SEI-02",
+          "number": "20736/2026",
+          "after": {
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "reiterado_sem_nova_movimentacao"
+          }
+        },
+        {
+          "id": "SEI-03",
+          "number": "20608/2026",
+          "after": {
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "reiterado_sem_nova_movimentacao"
+          }
+        },
+        {
+          "id": "SEI-07",
+          "number": "21997/2026",
+          "after": {
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "reiterado_sem_nova_movimentacao"
+          }
+        },
+        {
+          "id": "SEI-08",
+          "number": "16537/2026",
+          "after": {
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "reiterado_sem_nova_movimentacao"
+          }
+        },
+        {
+          "id": "SEI-09",
+          "number": "15083/2026",
+          "after": {
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "reiterado_sem_nova_movimentacao"
+          }
+        },
+        {
+          "id": "SEI-10",
+          "number": "18501/2026",
+          "after": {
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "reiterado_sem_nova_movimentacao"
+          }
+        },
+        {
+          "id": "SEI-11",
+          "number": "20451/2026",
+          "after": {
+            "last_report_received_date": "2026-11-30",
+            "update_kind": "reiterado_sem_nova_movimentacao"
+          }
+        },
+        {
+          "id": "P01",
+          "fields": [
+            "sei",
+            "last_report",
+            "next_action",
+            "source_ids"
+          ]
+        },
+        {
+          "id": "P02",
+          "fields": [
+            "sei",
+            "last_report",
+            "next_action",
+            "source_ids"
+          ]
+        },
+        {
+          "id": "P07",
+          "fields": [
+            "sei",
+            "last_report",
+            "next_action",
+            "source_ids"
+          ]
+        },
+        {
+          "id": "P13",
+          "fields": [
+            "sei",
+            "last_report",
+            "next_action",
+            "source_ids"
+          ]
+        },
+        {
+          "id": "R04",
+          "fields": [
+            "action",
+            "last_report",
+            "source_ids"
+          ]
+        },
+        {
+          "id": "R40",
+          "fields": [
+            "novo"
+          ]
+        },
+        {
+          "id": "R41",
+          "fields": [
+            "novo"
+          ]
+        },
+        {
+          "id": "R42",
+          "fields": [
+            "novo"
+          ]
+        },
+        {
+          "id": "R43",
+          "fields": [
+            "novo"
+          ]
+        },
+        {
+          "id": "R44",
+          "fields": [
+            "novo"
+          ]
+        },
+        {
+          "id": "R45",
+          "fields": [
+            "novo"
+          ]
+        }
+      ]
+    },
     {
       "id": "SEI-ATUALIZACAO-20261126",
       "type": "atualizacao_sei",
@@ -3040,6 +3428,346 @@
   ],
   "sei_tracking": [
     {
+      "id": "SEI-18",
+      "number": "04564/2026",
+      "title": "Contratação de instrutores e pró-labore",
+      "project_id": "P01",
+      "responsible": "A confirmar",
+      "priority": "Monitorar",
+      "status_current": "SG solicitou minuta de ato normativo à ENAJU",
+      "current_unit": null,
+      "current_unit_verified": false,
+      "last_reported_unit": "ENAJU (destinatária da solicitação)",
+      "awaiting": "Consolidar a minuta disciplinadora da contratação de instrutores e do pró-labore, para posterior submissão à Presidência; articular com os SEIs 20659/2026 e 03347/2026.",
+      "last_movement": "SG solicitou elaboração de minuta de ato normativo disciplinador da contratação de instrutores e pagamento de pró-labore, para posterior submissão à Presidência.",
+      "last_movement_date": null,
+      "last_verified_at": null,
+      "tracked_since": "2026-11-30",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
+      "last_report_received_date": "2026-11-30",
+      "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
+      "evidence": "SG solicitou elaboração de minuta de ato normativo disciplinador da contratação de instrutores e pagamento de pró-labore, para posterior submissão à Presidência.",
+      "verification_method": "informe_coordenacao_sem_consulta_direta_ao_sei",
+      "source_id": "S28",
+      "last_update_at": "2026-11-30T16:16:00.000Z",
+      "last_update_kind": "novo",
+      "last_update_channel": "informe",
+      "last_update_note": "SG solicitou elaboração de minuta de ato normativo disciplinador da contratação de instrutores e pagamento de pró-labore, para posterior submissão à Presidência.",
+      "update_note": "Data do informe não equivale à data de movimentação; unidade atual não verificada.",
+      "updates": [
+        {
+          "id": "SEI-UPD-20261130-04564",
+          "at": "2026-11-30T16:16:00.000Z",
+          "kind": "novo",
+          "channel": "informe",
+          "actor": "Coordenação ENAJU (informe registrado)",
+          "text": "SG solicitou elaboração de minuta de ato normativo disciplinador da contratação de instrutores e pagamento de pró-labore, para posterior submissão à Presidência.",
+          "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI."
+        }
+      ]
+    },
+    {
+      "id": "SEI-20",
+      "number": "03347/2026",
+      "title": "Antecedentes e manifestações jurídicas sobre colaboradores",
+      "project_id": "P01",
+      "responsible": "A confirmar",
+      "priority": "Monitorar",
+      "status_current": "GPR solicitou minuta de ato normativo à ENAJU",
+      "current_unit": null,
+      "current_unit_verified": false,
+      "last_reported_unit": "ENAJU (destinatária da solicitação)",
+      "awaiting": "Consolidar os antecedentes jurídicos e harmonizar a minuta com os SEIs 04564/2026 e 20659/2026; verificar o tratamento das demandas de pagamento.",
+      "last_movement": "GPR solicitou minuta disciplinadora da contratação de instrutores e pagamento de pró-labore. Há demanda de pagamento informada, sem decisão registrada.",
+      "last_movement_date": null,
+      "last_verified_at": null,
+      "tracked_since": "2026-11-30",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
+      "last_report_received_date": "2026-11-30",
+      "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
+      "evidence": "GPR solicitou minuta disciplinadora da contratação de instrutores e pagamento de pró-labore. Há demanda de pagamento informada, sem decisão registrada.",
+      "verification_method": "informe_coordenacao_sem_consulta_direta_ao_sei",
+      "source_id": "S28",
+      "last_update_at": "2026-11-30T16:16:00.000Z",
+      "last_update_kind": "novo",
+      "last_update_channel": "informe",
+      "last_update_note": "GPR solicitou minuta disciplinadora da contratação de instrutores e pagamento de pró-labore. Há demanda de pagamento informada, sem decisão registrada.",
+      "update_note": "Data do informe não equivale à data de movimentação; unidade atual não verificada.",
+      "updates": [
+        {
+          "id": "SEI-UPD-20261130-03347",
+          "at": "2026-11-30T16:16:00.000Z",
+          "kind": "novo",
+          "channel": "informe",
+          "actor": "Coordenação ENAJU (informe registrado)",
+          "text": "GPR solicitou minuta disciplinadora da contratação de instrutores e pagamento de pró-labore. Há demanda de pagamento informada, sem decisão registrada.",
+          "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI."
+        }
+      ]
+    },
+    {
+      "id": "SEI-19",
+      "number": "20659/2026",
+      "title": "GECC e colaboradores educacionais",
+      "project_id": "P01",
+      "responsible": "A confirmar",
+      "priority": "Monitorar",
+      "status_current": "Situação atual não informada",
+      "current_unit": null,
+      "current_unit_verified": false,
+      "last_reported_unit": "Unidade não informada",
+      "awaiting": "Verificar a movimentação e articular a disciplina da GECC e dos colaboradores educacionais com a proposta normativa integrada.",
+      "last_movement": "O informe identifica o objeto, mas não descreve movimentação, decisão ou unidade de tramitação.",
+      "last_movement_date": null,
+      "last_verified_at": null,
+      "tracked_since": "2026-11-30",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
+      "last_report_received_date": "2026-11-30",
+      "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
+      "evidence": "O informe identifica o objeto, mas não descreve movimentação, decisão ou unidade de tramitação.",
+      "verification_method": "informe_coordenacao_sem_consulta_direta_ao_sei",
+      "source_id": "S28",
+      "last_update_at": "2026-11-30T16:16:00.000Z",
+      "last_update_kind": "novo",
+      "last_update_channel": "informe",
+      "last_update_note": "O informe identifica o objeto, mas não descreve movimentação, decisão ou unidade de tramitação.",
+      "update_note": "Data do informe não equivale à data de movimentação; unidade atual não verificada.",
+      "updates": [
+        {
+          "id": "SEI-UPD-20261130-20659",
+          "at": "2026-11-30T16:16:00.000Z",
+          "kind": "novo",
+          "channel": "informe",
+          "actor": "Coordenação ENAJU (informe registrado)",
+          "text": "O informe identifica o objeto, mas não descreve movimentação, decisão ou unidade de tramitação.",
+          "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI."
+        }
+      ]
+    },
+    {
+      "id": "SEI-04",
+      "number": "20650/2026",
+      "title": "ENAJU Tech — consolidação e plano ENAJU–DTI",
+      "project_id": "P07",
+      "responsible": "Igor · Isley · Igor Guimarães",
+      "priority": "Monitorar",
+      "status_current": "DTI favorável; Áudio e Vídeo e DIMM com restrições de capacidade",
+      "current_unit": null,
+      "current_unit_verified": false,
+      "last_reported_unit": "DTI, SCS e Fundo de Modernização (destinatários da SEP)",
+      "awaiting": "ENAJU: consolidar a versão única conforme apontamento da COAG, priorizar requisitos negociais e designar o responsável pelo produto. DTI: designar ponto focal e arquiteto de referência e, após receber os requisitos, elaborar diagnóstico e estimativa de esforço. ENAJU e DTI: revisar cronograma e orçamento conforme o plano de execução e a priorização no Portfólio de TIC e formalizar o plano de trabalho conjunto. Para dimensionar a capacidade audiovisual, detalhar duração, formato, complexidade, frequência de gravação, infraestrutura e prazos de entrega. Considerar a indisponibilidade da DIMM para dedicação exclusiva ou atendimento em escala e pactuar capacidade de produção.",
+      "last_movement": "Em 16/10, a SEP concordou com o projeto e o encaminhou ao DTI, à SCS e ao Fundo de Modernização do CNJ. A SCS distribuiu a suas áreas em 20/10. O DTI manifestou-se favoravelmente, sem data informada. Em 10/11, a Coordenadoria de Áudio e Vídeo também se manifestou favoravelmente, com ressalva de capacidade e necessidade de avaliar o impacto nos serviços ordinários. Não há retorno do Fundo informado nesta rodada. No informe de 30/11, acrescentou-se manifestação favorável da DIMM, com limitação de disponibilidade para dedicação exclusiva ou atendimento em escala; data da manifestação não informada.",
+      "last_movement_date": "2026-11-10",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
+      "last_verified_at": null,
+      "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
+      "evidence": "Nova informação: DIMM favorável, mas sem disponibilidade de profissionais para dedicação exclusiva ou atendimento em escala a um programa. Mantêm-se os cinco encaminhamentos do DTI e a necessidade de dimensionar o audiovisual.",
+      "tracked_since": "2026-11-13",
+      "last_report_received_date": "2026-11-30",
+      "verification_method": "informe_coordenacao_sem_consulta_direta_ao_sei",
+      "update_note": "Data do informe não equivale à data de movimentação; unidade atual não verificada.",
+      "source_id": "S28",
+      "updates": [
+        {
+          "id": "SEI-UPD-20261125-20650",
+          "at": "2026-11-25T20:17:32.154Z",
+          "actor": "Coordenação ENAJU (informe registrado)",
+          "text": "Em 16/10, a SEP concordou com o projeto e o encaminhou ao DTI, à SCS e ao Fundo de Modernização do CNJ. A SCS distribuiu a suas áreas em 20/10. O DTI manifestou-se favoravelmente, sem data informada. Em 10/11, a Coordenadoria de Áudio e Vídeo também se manifestou favoravelmente, com ressalva de capacidade e necessidade de avaliar o impacto nos serviços ordinários. Não há retorno do Fundo informado nesta rodada.",
+          "source": "Informe de acompanhamento processual fornecido pela coordenação em 25/11/2026. Sem consulta direta ao SEI.",
+          "kind": "alterado",
+          "channel": "informe"
+        },
+        {
+          "id": "SEI-UPD-20261130-20650",
+          "at": "2026-11-30T16:16:00.000Z",
+          "kind": "alterado",
+          "channel": "informe",
+          "actor": "Coordenação ENAJU (informe registrado)",
+          "text": "Nova informação: DIMM favorável, mas sem disponibilidade de profissionais para dedicação exclusiva ou atendimento em escala a um programa. Mantêm-se os cinco encaminhamentos do DTI e a necessidade de dimensionar o audiovisual.",
+          "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI."
+        }
+      ],
+      "last_update_at": "2026-11-30T16:16:00.000Z",
+      "last_update_note": "Nova informação: DIMM favorável, mas sem disponibilidade de profissionais para dedicação exclusiva ou atendimento em escala a um programa. Mantêm-se os cinco encaminhamentos do DTI e a necessidade de dimensionar o audiovisual.",
+      "last_update_kind": "alterado",
+      "last_update_channel": "informe"
+    },
+    {
+      "id": "SEI-16",
+      "number": "06504/2023",
+      "title": "Plano de Ação da Política Nacional de Formação",
+      "project_id": "P02",
+      "responsible": "A confirmar",
+      "priority": "Monitorar",
+      "status_current": "Plano de Ação registrado no Sistema PJNP",
+      "current_unit": null,
+      "current_unit_verified": false,
+      "last_reported_unit": "NGPJ (unidade que informou)",
+      "awaiting": "Enviar ao NGPJ o Plano de Ação sempre que houver alterações e cadastrar iniciativas e produtos no Sistema PJNP.",
+      "last_movement": "NGPJ informou o recebimento e registro do Plano de Ação; solicitou atualização a cada modificação e cadastramento de iniciativas e produtos.",
+      "last_movement_date": null,
+      "last_verified_at": null,
+      "tracked_since": "2026-11-30",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
+      "last_report_received_date": "2026-11-30",
+      "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
+      "evidence": "NGPJ informou o recebimento e registro do Plano de Ação; solicitou atualização a cada modificação e cadastramento de iniciativas e produtos.",
+      "verification_method": "informe_coordenacao_sem_consulta_direta_ao_sei",
+      "source_id": "S28",
+      "last_update_at": "2026-11-30T16:16:00.000Z",
+      "last_update_kind": "novo",
+      "last_update_channel": "informe",
+      "last_update_note": "NGPJ informou o recebimento e registro do Plano de Ação; solicitou atualização a cada modificação e cadastramento de iniciativas e produtos.",
+      "update_note": "Data do informe não equivale à data de movimentação; unidade atual não verificada.",
+      "updates": [
+        {
+          "id": "SEI-UPD-20261130-06504",
+          "at": "2026-11-30T16:16:00.000Z",
+          "kind": "novo",
+          "channel": "informe",
+          "actor": "Coordenação ENAJU (informe registrado)",
+          "text": "NGPJ informou o recebimento e registro do Plano de Ação; solicitou atualização a cada modificação e cadastramento de iniciativas e produtos.",
+          "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI."
+        }
+      ]
+    },
+    {
+      "id": "SEI-17",
+      "number": "02533/2026",
+      "title": "Revisão da Política Nacional de Formação",
+      "project_id": "P02",
+      "responsible": "A confirmar",
+      "priority": "Monitorar",
+      "status_current": "SEP anuiu à proposta de coordenação do GT; encaminhamento ao supervisor da Política",
+      "current_unit": null,
+      "current_unit_verified": false,
+      "last_reported_unit": "Gabinete do conselheiro supervisor (destinatário)",
+      "awaiting": "Acompanhar a manifestação do conselheiro supervisor sobre a coordenação do GT de revisão da Resolução CNJ nº 192/2014.",
+      "last_movement": "SEP anuiu à sugestão de que o supervisor da Política Nacional de Formação coordene o GT e encaminhou a proposta ao conselheiro em 24/11/2026.",
+      "last_movement_date": "2026-11-24",
+      "last_verified_at": null,
+      "tracked_since": "2026-11-30",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
+      "last_report_received_date": "2026-11-30",
+      "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
+      "evidence": "SEP anuiu à sugestão de que o supervisor da Política Nacional de Formação coordene o GT e encaminhou a proposta ao conselheiro em 24/11/2026.",
+      "verification_method": "informe_coordenacao_sem_consulta_direta_ao_sei",
+      "source_id": "S28",
+      "last_update_at": "2026-11-30T16:16:00.000Z",
+      "last_update_kind": "novo",
+      "last_update_channel": "informe",
+      "last_update_note": "SEP anuiu à sugestão de que o supervisor da Política Nacional de Formação coordene o GT e encaminhou a proposta ao conselheiro em 24/11/2026.",
+      "update_note": "Data do informe não equivale à data de movimentação; unidade atual não verificada.",
+      "updates": [
+        {
+          "id": "SEI-UPD-20261130-02533",
+          "at": "2026-11-30T16:16:00.000Z",
+          "kind": "novo",
+          "channel": "informe",
+          "actor": "Coordenação ENAJU (informe registrado)",
+          "text": "SEP anuiu à sugestão de que o supervisor da Política Nacional de Formação coordene o GT e encaminhou a proposta ao conselheiro em 24/11/2026.",
+          "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI."
+        }
+      ]
+    },
+    {
+      "id": "SEI-15",
+      "number": "16934/2025",
+      "title": "Institucionalização e estrutura organizacional",
+      "project_id": "P01",
+      "responsible": "A confirmar",
+      "priority": "Monitorar",
+      "status_current": "Conselho Superior incluído no Painel de Colegiados",
+      "current_unit": null,
+      "current_unit_verified": false,
+      "last_reported_unit": "NGPJ (unidade que informou)",
+      "awaiting": "Conferir o registro do Conselho Superior no Painel de Colegiados e manter os dados atualizados.",
+      "last_movement": "NGPJ informou a atualização do Painel de Colegiados com o Conselho Superior da ENAJU.",
+      "last_movement_date": null,
+      "last_verified_at": null,
+      "tracked_since": "2026-11-30",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
+      "last_report_received_date": "2026-11-30",
+      "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
+      "evidence": "NGPJ informou a atualização do Painel de Colegiados com o Conselho Superior da ENAJU.",
+      "verification_method": "informe_coordenacao_sem_consulta_direta_ao_sei",
+      "source_id": "S28",
+      "last_update_at": "2026-11-30T16:16:00.000Z",
+      "last_update_kind": "novo",
+      "last_update_channel": "informe",
+      "last_update_note": "NGPJ informou a atualização do Painel de Colegiados com o Conselho Superior da ENAJU.",
+      "update_note": "Data do informe não equivale à data de movimentação; unidade atual não verificada.",
+      "updates": [
+        {
+          "id": "SEI-UPD-20261130-16934",
+          "at": "2026-11-30T16:16:00.000Z",
+          "kind": "novo",
+          "channel": "informe",
+          "actor": "Coordenação ENAJU (informe registrado)",
+          "text": "NGPJ informou a atualização do Painel de Colegiados com o Conselho Superior da ENAJU.",
+          "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI."
+        }
+      ]
+    },
+    {
+      "id": "SEI-05",
+      "number": "02704/2026",
+      "title": "Diagnóstico das Escolas — relatório e autorização de publicação",
+      "project_id": "P13",
+      "responsible": "Igor · Danielly",
+      "priority": "Monitorar",
+      "status_current": "Despacho assinado e enviado, com ISBN na ficha catalográfica",
+      "current_unit": null,
+      "current_unit_verified": false,
+      "last_reported_unit": "SCS (publicação solicitada)",
+      "awaiting": "Acompanhar a aplicação da ficha ao relatório e a publicação pela SCS. Registrar o link somente quando a publicação estiver disponível.",
+      "last_movement": "A ficha catalográfica enviada pela COIN já contém o ISBN. O despacho que solicita a aplicação da ficha ao relatório e a publicação do Diagnóstico das Escolas foi assinado e enviado, segundo o informe. O informe de 30/11 explicita que o pedido à SCS para aplicação da ficha catalográfica e publicação foi encaminhado em 26/11.",
+      "last_movement_date": "2026-11-26",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
+      "last_verified_at": null,
+      "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI.",
+      "evidence": "Data do pedido à SCS explicitada: 26/11/2026. Mantidos os registros anteriores de autorização da Presidência, ficha com ISBN e despacho enviado; publicação não confirmada.",
+      "tracked_since": "2026-11-13",
+      "last_report_received_date": "2026-11-30",
+      "verification_method": "informe_coordenacao_sem_consulta_direta_ao_sei",
+      "update_note": "Data do informe não equivale à data de movimentação; unidade atual não verificada.",
+      "presidency_publication_approved": true,
+      "source_id": "S28",
+      "updates": [
+        {
+          "id": "SEI-UPD-20261126-02704",
+          "at": "2026-11-26T16:54:48.657Z",
+          "kind": "alterado",
+          "channel": "informe",
+          "actor": "Coordenação ENAJU (informe registrado)",
+          "text": "Assinatura e envio do despacho para aplicação da ficha catalográfica e publicação confirmados no informe. ISBN já consta na ficha. Publicação ainda não confirmada.",
+          "source": "Atualização de acompanhamento compartilhada pela coordenação em 26/11/2026, sem consulta direta ao SEI."
+        },
+        {
+          "id": "SEI-UPD-20261125-02704",
+          "at": "2026-11-25T20:17:32.154Z",
+          "actor": "Coordenação ENAJU (informe registrado)",
+          "text": "Após autorização de publicação registrada na rodada anterior, o relatório foi enviado à COIN para solicitação de ficha catalográfica e ISBN. A COIN enviou a ficha e houve despacho à SCS para publicação. A atribuição do ISBN e a efetiva publicação não foram confirmadas no informe.",
+          "source": "Informe de acompanhamento processual fornecido pela coordenação em 25/11/2026. Sem consulta direta ao SEI.",
+          "kind": "alterado",
+          "channel": "informe"
+        },
+        {
+          "id": "SEI-UPD-20261130-02704",
+          "at": "2026-11-30T16:16:00.000Z",
+          "kind": "alterado",
+          "channel": "informe",
+          "actor": "Coordenação ENAJU (informe registrado)",
+          "text": "Data do pedido à SCS explicitada: 26/11/2026. Mantidos os registros anteriores de autorização da Presidência, ficha com ISBN e despacho enviado; publicação não confirmada.",
+          "source": "Informe de acompanhamento compartilhado pela coordenação em 30/11/2026; sem consulta direta ao SEI."
+        }
+      ],
+      "last_update_at": "2026-11-30T16:16:00.000Z",
+      "last_update_note": "Data do pedido à SCS explicitada: 26/11/2026. Mantidos os registros anteriores de autorização da Presidência, ficha com ISBN e despacho enviado; publicação não confirmada.",
+      "last_update_kind": "alterado",
+      "last_update_channel": "informe"
+    },
+    {
       "id": "SEI-14",
       "number": "24582/2026",
       "title": "Encerramento do exercício financeiro de 2026",
@@ -3161,55 +3889,6 @@
       ]
     },
     {
-      "id": "SEI-05",
-      "number": "02704/2026",
-      "title": "Diagnóstico das Escolas — relatório e autorização de publicação",
-      "project_id": "P13",
-      "responsible": "Igor · Danielly",
-      "priority": "Monitorar",
-      "status_current": "Despacho assinado e enviado, com ISBN na ficha catalográfica",
-      "current_unit": null,
-      "current_unit_verified": false,
-      "last_reported_unit": "SCS (publicação solicitada)",
-      "awaiting": "Acompanhar a aplicação da ficha ao relatório e a publicação pela SCS. Registrar o link somente quando a publicação estiver disponível.",
-      "last_movement": "A ficha catalográfica enviada pela COIN já contém o ISBN. O despacho que solicita a aplicação da ficha ao relatório e a publicação do Diagnóstico das Escolas foi assinado e enviado, segundo o informe.",
-      "last_movement_date": null,
-      "last_checked_at": "2026-11-26T16:54:48.657Z",
-      "last_verified_at": null,
-      "source": "Atualização de acompanhamento compartilhada pela coordenação em 26/11/2026, sem consulta direta ao SEI.",
-      "evidence": "Assinatura e envio do despacho para aplicação da ficha catalográfica e publicação confirmados no informe. ISBN já consta na ficha. Publicação ainda não confirmada.",
-      "tracked_since": "2026-11-13",
-      "last_report_received_date": "2026-11-26",
-      "verification_method": "informe_coordenacao_sem_consulta_direta_ao_sei",
-      "update_note": "A data formal do envio, o recebimento pela SCS e a publicação não foram informados.",
-      "presidency_publication_approved": true,
-      "source_id": "S27",
-      "updates": [
-        {
-          "id": "SEI-UPD-20261126-02704",
-          "at": "2026-11-26T16:54:48.657Z",
-          "kind": "alterado",
-          "channel": "informe",
-          "actor": "Coordenação ENAJU (informe registrado)",
-          "text": "Assinatura e envio do despacho para aplicação da ficha catalográfica e publicação confirmados no informe. ISBN já consta na ficha. Publicação ainda não confirmada.",
-          "source": "Atualização de acompanhamento compartilhada pela coordenação em 26/11/2026, sem consulta direta ao SEI."
-        },
-        {
-          "id": "SEI-UPD-20261125-02704",
-          "at": "2026-11-25T20:17:32.154Z",
-          "actor": "Coordenação ENAJU (informe registrado)",
-          "text": "Após autorização de publicação registrada na rodada anterior, o relatório foi enviado à COIN para solicitação de ficha catalográfica e ISBN. A COIN enviou a ficha e houve despacho à SCS para publicação. A atribuição do ISBN e a efetiva publicação não foram confirmadas no informe.",
-          "source": "Informe de acompanhamento processual fornecido pela coordenação em 25/11/2026. Sem consulta direta ao SEI.",
-          "kind": "alterado",
-          "channel": "informe"
-        }
-      ],
-      "last_update_at": "2026-11-26T16:54:48.657Z",
-      "last_update_note": "Assinatura e envio do despacho para aplicação da ficha catalográfica e publicação confirmados no informe. ISBN já consta na ficha. Publicação ainda não confirmada.",
-      "last_update_kind": "alterado",
-      "last_update_channel": "informe"
-    },
-    {
       "id": "SEI-07",
       "number": "21997/2026",
       "title": "Relatório sobre Ações Formativas 2026",
@@ -3223,9 +3902,9 @@
       "awaiting": "Acompanhar o encaminhamento da versão diagramada após o envio do despacho. O informe não confirma publicação do relatório.",
       "last_movement": "Após a correção do Relatório sobre Ações Formativas 2026, foi assinado e enviado o despacho que aprova a diagramação apresentada pela DIMM.",
       "last_movement_date": null,
-      "last_checked_at": "2026-11-26T16:54:48.657Z",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
       "last_verified_at": null,
-      "last_report_received_date": "2026-11-26",
+      "last_report_received_date": "2026-11-30",
       "source": "Atualização de acompanhamento compartilhada pela coordenação em 26/11/2026, sem consulta direta ao SEI.",
       "evidence": "Assinatura e envio do despacho que aprova a diagramação da DIMM confirmados no informe.",
       "tracked_since": "2026-11-13",
@@ -3306,45 +3985,6 @@
       "last_update_channel": "informe"
     },
     {
-      "id": "SEI-04",
-      "number": "20650/2026",
-      "title": "ENAJU Tech — consolidação e plano ENAJU–DTI",
-      "project_id": "P07",
-      "responsible": "Igor · Isley · Igor Guimarães",
-      "priority": "Monitorar",
-      "status_current": "DTI favorável; Área de Áudio e Vídeo favorável com ressalvas",
-      "current_unit": null,
-      "current_unit_verified": false,
-      "last_reported_unit": "DTI, SCS e Fundo de Modernização (destinatários da SEP)",
-      "awaiting": "ENAJU: consolidar a versão única conforme apontamento da COAG, priorizar requisitos negociais e designar o responsável pelo produto. DTI: designar ponto focal e arquiteto de referência e, após receber os requisitos, elaborar diagnóstico e estimativa de esforço. ENAJU e DTI: revisar cronograma e orçamento conforme o plano de execução e a priorização no Portfólio de TIC e formalizar o plano de trabalho conjunto. Para dimensionar a capacidade audiovisual, detalhar duração, formato, complexidade, frequência de gravação, infraestrutura e prazos de entrega.",
-      "last_movement": "Em 16/10, a SEP concordou com o projeto e o encaminhou ao DTI, à SCS e ao Fundo de Modernização do CNJ. A SCS distribuiu a suas áreas em 20/10. O DTI manifestou-se favoravelmente, sem data informada. Em 10/11, a Coordenadoria de Áudio e Vídeo também se manifestou favoravelmente, com ressalva de capacidade e necessidade de avaliar o impacto nos serviços ordinários. Não há retorno do Fundo informado nesta rodada.",
-      "last_movement_date": "2026-11-10",
-      "last_checked_at": "2026-11-25T20:17:32.154Z",
-      "last_verified_at": null,
-      "source": "Informe de acompanhamento processual fornecido pela coordenação em 25/11/2026. Sem consulta direta ao SEI.",
-      "evidence": "DTI favorável; Área de Áudio e Vídeo favorável com ressalvas.",
-      "tracked_since": "2026-11-13",
-      "last_report_received_date": "2026-11-25",
-      "verification_method": "informe_coordenacao_sem_consulta_direta_ao_sei",
-      "update_note": "Não houve nova confirmação da unidade atual neste informe.",
-      "source_id": "S26",
-      "updates": [
-        {
-          "id": "SEI-UPD-20261125-20650",
-          "at": "2026-11-25T20:17:32.154Z",
-          "actor": "Coordenação ENAJU (informe registrado)",
-          "text": "Em 16/10, a SEP concordou com o projeto e o encaminhou ao DTI, à SCS e ao Fundo de Modernização do CNJ. A SCS distribuiu a suas áreas em 20/10. O DTI manifestou-se favoravelmente, sem data informada. Em 10/11, a Coordenadoria de Áudio e Vídeo também se manifestou favoravelmente, com ressalva de capacidade e necessidade de avaliar o impacto nos serviços ordinários. Não há retorno do Fundo informado nesta rodada.",
-          "source": "Informe de acompanhamento processual fornecido pela coordenação em 25/11/2026. Sem consulta direta ao SEI.",
-          "kind": "alterado",
-          "channel": "informe"
-        }
-      ],
-      "last_update_at": "2026-11-25T20:17:32.154Z",
-      "last_update_note": "Em 16/10, a SEP concordou com o projeto e o encaminhou ao DTI, à SCS e ao Fundo de Modernização do CNJ. A SCS distribuiu a suas áreas em 20/10. O DTI manifestou-se favoravelmente, sem data informada. Em 10/11, a Coordenadoria de Áudio e Vídeo também se manifestou favoravelmente, com ressalva de capacidade e necessidade de avaliar o impacto nos serviços ordinários. Não há retorno do Fundo informado nesta rodada.",
-      "last_update_kind": "alterado",
-      "last_update_channel": "informe"
-    },
-    {
       "id": "SEI-10",
       "number": "18501/2026",
       "title": "ENAJU Talks — realinhamento de cronograma",
@@ -3358,9 +3998,9 @@
       "awaiting": "Definir quem assume as rotinas editoriais e pactuar com a SCS novas datas para identidade visual e sonora, preparação do ambiente, episódio-piloto e início da primeira temporada. O calendário original não representa compromissos confirmados para a etapa revista.",
       "last_movement": "A SCS informou que seu apoio se limita às atividades técnicas de gravação e edição, sem assumir as rotinas editoriais. Indicou a necessidade de repactuar as entregas originalmente previstas de 19/10 a 30/11/2026 e o início da temporada previsto para 01/12/2026. O acúmulo de entregas de fim de exercício impede absorver de imediato o escopo original.",
       "last_movement_date": null,
-      "last_checked_at": "2026-11-25T20:17:32.154Z",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
       "last_verified_at": "2026-11-13T16:36:00-03:00",
-      "last_report_received_date": "2026-11-25",
+      "last_report_received_date": "2026-11-30",
       "source": "Informe de acompanhamento processual fornecido pela coordenação em 25/11/2026. Sem consulta direta ao SEI.",
       "evidence": "SCS oferece gravação e edição; cronograma a repactuar.",
       "tracked_since": "2026-11-13",
@@ -3397,9 +4037,9 @@
       "awaiting": "Acompanhar a análise ou o próximo encaminhamento da SEP.",
       "last_movement": "O ECP aprovou o projeto de Reestruturação e Consolidação Institucional da ENAJU e o encaminhou à SEP em 12/11/2026.",
       "last_movement_date": "2026-11-12",
-      "last_checked_at": "2026-11-25T20:17:32.154Z",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
       "last_verified_at": "2026-11-13T20:44:34.613Z",
-      "last_report_received_date": "2026-11-25",
+      "last_report_received_date": "2026-11-30",
       "source": "Informe de acompanhamento processual fornecido pela coordenação em 25/11/2026. Sem consulta direta ao SEI.",
       "evidence": "ECP aprovou o projeto; encaminhado à SEP em 12/11.",
       "tracked_since": "2026-11-13",
@@ -3436,12 +4076,12 @@
       "awaiting": "Acompanhar a manifestação da DIGN.",
       "last_movement": "A SG encaminhou à DIGN em 29/10/2026 para manifestação sobre o credenciamento de cursos e o Selo ENAJU de Qualidade.",
       "last_movement_date": "2026-10-29",
-      "last_checked_at": "2026-11-25T20:17:32.154Z",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
       "last_verified_at": "2026-11-13T16:36:00-03:00",
       "source": "Informe de acompanhamento processual fornecido pela coordenação em 25/11/2026. Sem consulta direta ao SEI.",
       "evidence": "Encaminhado à DIGN para manifestação.",
       "tracked_since": "2026-11-13",
-      "last_report_received_date": "2026-11-25",
+      "last_report_received_date": "2026-11-30",
       "verification_method": "informe_coordenacao_sem_consulta_direta_ao_sei",
       "update_note": "A unidade exibida é a posição anteriormente informada pela coordenação, em 13/11/2026. O informe de 25/11 não reconfirma a localização na caixa SEI.",
       "source_id": "S26",
@@ -3475,12 +4115,12 @@
       "awaiting": "Acompanhar a análise da minuta ajustada. A remessa não constitui o ato de instituição do Comitê.",
       "last_movement": "Em 05/11/2026, a ENAJU encaminhou a minuta com as alterações solicitadas pela DIGN.",
       "last_movement_date": "2026-11-05",
-      "last_checked_at": "2026-11-25T20:17:32.154Z",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
       "last_verified_at": "2026-11-13T16:36:00-03:00",
       "source": "Informe de acompanhamento processual fornecido pela coordenação em 25/11/2026. Sem consulta direta ao SEI.",
       "evidence": "Minuta do Comitê Executivo ajustada e encaminhada pela ENAJU.",
       "tracked_since": "2026-11-13",
-      "last_report_received_date": "2026-11-25",
+      "last_report_received_date": "2026-11-30",
       "verification_method": "informe_coordenacao_sem_consulta_direta_ao_sei",
       "update_note": "A unidade exibida é a posição anteriormente informada pela coordenação, em 13/11/2026. O informe de 25/11 não reconfirma a localização na caixa SEI.",
       "source_id": "S26",
@@ -3514,12 +4154,12 @@
       "awaiting": "Conferir a via assinada e acompanhar os encaminhamentos da ata. Não há indicação de encerramento do processo.",
       "last_movement": "Quatro assinaturas da ata do Conselho Superior foram informadas. A data de assinatura e a unidade de tramitação não constam no informe atual.",
       "last_movement_date": null,
-      "last_checked_at": "2026-11-25T20:17:32.154Z",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
       "last_verified_at": "2026-11-13T16:36:00-03:00",
       "source": "Informe de acompanhamento processual fornecido pela coordenação em 25/11/2026. Sem consulta direta ao SEI.",
       "evidence": "Quatro assinaturas da ata informadas.",
       "tracked_since": "2026-11-13",
-      "last_report_received_date": "2026-11-25",
+      "last_report_received_date": "2026-11-30",
       "verification_method": "informe_coordenacao_sem_consulta_direta_ao_sei",
       "update_note": "A unidade exibida é a posição anteriormente informada pela coordenação, em 13/11/2026. O informe de 25/11 não reconfirma a localização na caixa SEI.",
       "source_id": "S26",
@@ -3553,9 +4193,9 @@
       "awaiting": "Acompanhar a análise da minuta de portaria. A infraestrutura editorial é acompanhada separadamente no SEI 24452/2026.",
       "last_movement": "Em 29/09/2026, a SG encaminhou à DIGN a minuta de portaria dos Cadernos ENAJU para análise.",
       "last_movement_date": "2026-09-29",
-      "last_checked_at": "2026-11-25T20:17:32.154Z",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
       "last_verified_at": "2026-11-13T16:36:00-03:00",
-      "last_report_received_date": "2026-11-25",
+      "last_report_received_date": "2026-11-30",
       "source": "Informe de acompanhamento processual fornecido pela coordenação em 25/11/2026. Sem consulta direta ao SEI.",
       "evidence": "Minuta de portaria encaminhada à DIGN.",
       "tracked_since": "2026-11-13",
@@ -3592,9 +4232,9 @@
       "awaiting": "Acompanhar manifestação da SCS sobre o plano.",
       "last_movement": "A SEP encaminhou o Plano de Comunicação Institucional da ENAJU à SCS para manifestação em 28/08/2026. Não há retorno posterior informado nesta rodada.",
       "last_movement_date": "2026-08-28",
-      "last_checked_at": "2026-11-25T20:17:32.154Z",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
       "last_verified_at": "2026-11-13T16:36:00-03:00",
-      "last_report_received_date": "2026-11-25",
+      "last_report_received_date": "2026-11-30",
       "source": "Informe de acompanhamento processual fornecido pela coordenação em 25/11/2026. Sem consulta direta ao SEI.",
       "evidence": "Plano encaminhado à SCS para manifestação.",
       "tracked_since": "2026-11-13",
@@ -3631,9 +4271,9 @@
       "awaiting": "Acompanhar a análise e o próximo encaminhamento da SEP.",
       "last_movement": "A solicitação de servidor do TJDFT foi encaminhada à SEP em 05/11/2026. O novo informe não confirma remessa à SGP.",
       "last_movement_date": "2026-11-05",
-      "last_checked_at": "2026-11-25T20:17:32.154Z",
+      "last_checked_at": "2026-11-30T16:16:00.000Z",
       "last_verified_at": "2026-11-13T16:36:00-03:00",
-      "last_report_received_date": "2026-11-25",
+      "last_report_received_date": "2026-11-30",
       "source": "Informe de acompanhamento processual fornecido pela coordenação em 25/11/2026. Sem consulta direta ao SEI.",
       "evidence": "Solicitação de servidor do TJDFT encaminhada à SEP.",
       "tracked_since": "2026-11-13",
@@ -3658,7 +4298,7 @@
     }
   ],
   "sei_tracking_policy": {
-    "scope": "Treze processos prioritários em acompanhamento. Inclui o SEI 24582/2026 (encerramento do exercício financeiro de 2026). O SEI 08366/2026 permanece no histórico.",
+    "scope": "Dezenove processos prioritários em acompanhamento, incluindo o encerramento do exercício financeiro de 2026; SEI 08366/2026 permanece no histórico.",
     "not_live": "Sem integração autenticada com o SEI. As atualizações refletem informes da coordenação, não consulta à caixa SEI.",
     "public_notice": "O site é público. Não inserir dados pessoais sensíveis, documentos internos ou peças sigilosas.",
     "status": "A situação de cada processo reflete o último informe registrado. Confirmações de assinatura ou envio não equivalem a publicação ou encerramento.",
