@@ -65,6 +65,14 @@
   const cardLink=(href,label,classes='')=>'<a'+(classes?' class="'+classes+'"':'')+' href="'+escape(href)+'" target="_blank" rel="noopener noreferrer">'+escape(label)+'</a>';
   const metric=(label,count)=>'<div class="trello-metric"><strong>'+integer.format(count)+'</strong><span>'+label+'</span></div>';
   const statusText=c=>c.complete?'Concluído':'Em acompanhamento';
+  function readPayload(payload) {
+    if(payload.length>LIMIT) throw new Error('O JSON excede o limite de 30 MB para leitura local.');
+    let raw;
+    try { raw=JSON.parse(payload.replace(/^\uFEFF/,'')); }
+    catch { throw new Error('Não foi possível ler o JSON. Use a opção “Exportar como JSON” do Trello.'); }
+    state.board=parseBoard(raw);
+    Object.assign(state,{query:'',list:'',flag:'',page:1,message:'Quadro carregado no navegador.',error:false});
+  }
   function cardRow(c,now,seiIndex) {
     const linked=[...new Map(c.sei.map(n=>seiIndex.get(n.replace(/\s/g,''))).filter(Boolean).map(item=>[item.id,item])).values()];
     const dueClass=isLate(c,now)?' class="trello-late"':'';
@@ -81,11 +89,15 @@
       '<h2 class="section-title" id="trello-heading">Trello</h2><p>Acompanhe os cartões do quadro da ENAJU em uma vista de leitura.</p></div>'+
       '<div class="toolbar-right" data-trello-actions><input type="file" data-trello-file accept=".json,application/json" hidden>'+
       '<button type="button" class="btn btn-solid" data-trello-pick>Importar JSON do Trello</button>'+
+      '<button type="button" class="btn btn-outline" data-trello-toggle aria-controls="trello-paste" aria-expanded="false">Colar JSON</button>'+
       '<button type="button" class="btn btn-outline" data-trello-clear hidden>Limpar importação</button>'+
       '<span data-trello-link></span></div></div>'+
       '<p class="trello-message" role="status" aria-live="polite" data-trello-message hidden></p>'+
+      '<section class="panel trello-intro" id="trello-paste" data-trello-paste hidden><div class="field full">'+
+      '<label for="trello-paste-value">JSON exportado do Trello</label><textarea id="trello-paste-value" rows="5" autocomplete="off" spellcheck="false"></textarea></div>'+
+      '<div class="form-actions"><button type="button" class="btn btn-solid" data-trello-read>Carregar dados nesta aba</button></div></section>'+
       '<section class="panel trello-intro" data-trello-intro><h3>Como trazer o quadro para o painel</h3>'+
-      '<p>No quadro privado da ENAJU, abra <strong>Menu → Imprimir, exportar e compartilhar → Exportar como JSON</strong>. Depois, selecione o arquivo nesta aba.</p>'+
+      '<p>No quadro privado da ENAJU, abra <strong>Menu → Imprimir, exportar e compartilhar → Exportar como JSON</strong>. Depois, selecione o arquivo ou cole o conteúdo nesta aba.</p>'+
       '<p>O conteúdo fica na memória desta página e desaparece ao recarregar. Nada é enviado ao GitHub ou ao Trello. A leitura não é automática e o Trello continua exigindo acesso ao abrir seus links.</p></section>'+
       '<section data-trello-loaded hidden><div class="trello-board-meta" data-trello-meta></div><div class="trello-metrics" data-trello-metrics></div>'+
       '<section class="panel trello-cards" aria-label="Cartões importados"><div class="filterbar trello-filters">'+
@@ -97,6 +109,12 @@
 
     const q=s=>root.querySelector('[data-trello-'+s+']');
     const file=q('file'),pick=q('pick'),clear=q('clear'),search=q('query'),listFilter=q('list'),flag=q('flag');
+    const paste=q('paste'),toggle=q('toggle'),value=paste.querySelector('textarea');
+    function showPaste(open) {
+      paste.hidden=!open;
+      toggle.setAttribute('aria-expanded',String(open));
+      if(open) value.focus(); else value.value='';
+    }
     function paintRows() {
       const board=state.board;
       if(!board) return;
@@ -142,6 +160,14 @@
     }
     refresh=paint;
     pick.addEventListener('click',()=>file.click());
+    toggle.addEventListener('click',()=>showPaste(paste.hidden));
+    q('read').addEventListener('click',()=>{
+      ++loadId;
+      state.busy=false;
+      try { readPayload(value.value);showPaste(false);toggle.focus(); }
+      catch(error){Object.assign(state,{message:error.message,error:true});}
+      paint();
+    });
     file.addEventListener('change',async()=>{
       const chosen=file.files?.[0];
       file.value='';
@@ -152,11 +178,8 @@
         if(chosen.size>LIMIT) throw new Error('O arquivo excede o limite de 30 MB para leitura local.');
         const payload=await chosen.text();
         if(current!==loadId) return;
-        let raw;
-        try { raw=JSON.parse(payload.replace(/^\uFEFF/,'')); }
-        catch { throw new Error('Não foi possível ler o JSON. Use a opção “Exportar como JSON” do Trello.'); }
-        state.board=parseBoard(raw);
-        Object.assign(state,{query:'',list:'',flag:'',page:1,message:'Quadro carregado no navegador.'});
+        readPayload(payload);
+        showPaste(false);
       } catch(error) {
         if(current!==loadId) return;
         Object.assign(state,{message:error.message,error:true});
@@ -167,6 +190,7 @@
     clear.addEventListener('click',()=>{
       ++loadId;
       Object.assign(state,{board:null,query:'',list:'',flag:'',page:1,message:'Importação removida desta página.',error:false,busy:false});
+      showPaste(false);
       paint();
       pick.focus();
     });
