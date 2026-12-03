@@ -267,3 +267,34 @@
 .data-table.sei-schedule-table{min-width:0}
 .sei-schedule-table th{position:static}
 @media(min-width:721px){.sei-schedule-table td:last-child{white-space:nowrap}}
+
+/* Trello — análise local do arquivo exportado, sem alterar a carteira. */
+.trello-view .toolbar-right {flex-wrap:wrap}
+.trello-view .toolbar-right a.btn {text-decoration:none}
+.trello-intro {max-width:780px;padding:22px}
+.trello-intro h3 {margin:0 0 10px;color:var(--navy)}
+.trello-intro p {margin:8px 0;color:var(--text);line-height:1.65}
+.trello-message {margin:0 0 16px;padding:10px 14px;background:var(--softcyan);border-radius:8px;color:var(--deep)}
+.trello-message.is-error {background:#fff0f0;color:#932b37;border:1px solid #f2c6cc}
+.trello-board-meta {margin:0 0 16px;line-height:1.6;overflow-wrap:anywhere}
+.trello-board-meta strong {font-size:16px;color:var(--deep)}
+.trello-board-meta span,.trello-count,.trello-pages span {color:var(--muted)}
+.trello-metrics {display:grid;gap:11px;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));margin-bottom:18px}
+.trello-metric {padding:14px;border:1px solid var(--line);background:var(--wash);border-radius:10px}
+.trello-metric strong {display:block;color:var(--navy);font-size:28px;line-height:1.3;font-variant-numeric:tabular-nums}
+.trello-metric span {display:block;font-weight:650;color:var(--text);font-size:13px}
+.trello-cards {padding:15px;min-width:0}
+.trello-filters {display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}
+.trello-filters label {display:grid;gap:5px;flex:1 1 151px;font-weight:650;color:var(--text);min-width:0}
+.trello-filters label:first-child {flex-basis:225px}
+.trello-filters input,.trello-filters select {width:100%;min-width:0;min-height:42px;padding:8px 10px;border:1px solid #c5d6e4;border-radius:7px;background:#fff;color:var(--ink)}
+.trello-table-wrap {width:100%;overflow-x:auto}
+.trello-table {min-width:700px}
+.trello-table td:first-child {min-width:230px;overflow-wrap:anywhere}
+.trello-table td {vertical-align:top}
+.trello-table td small,.trello-markers {display:block;margin-top:5px}
+.trello-table .trello-late {color:#9d343c;font-weight:650}
+.trello-table .trello-urgent {background:#ffeded;color:#902b35}
+.trello-count,.trello-empty {margin:10px 0}
+.trello-pages {display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:14px}
+.trello-footnote {margin:12px 0 0}

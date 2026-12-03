@@ -122,3 +122,9 @@ docs/CLOUDFLARE_DEPLOY.md
 - Campo de **Pesquisa rápida** abaixo do menu: resultados imediatos em projetos, demandas, processos SEI, responsáveis e marcos. Pesquisa sem acentos, por números ou palavras, e abre diretamente o item selecionado. Atalho **Ctrl+K** (ou **Cmd+K**).
 - Menu com link para o [Portal da Rede ENAJU](https://redenacional-enaju-cnj.github.io/rede-escolas-enaju/index.html), aberto em nova aba.
 - Busca inteiramente no JSON carregado, sem novos serviços e sem alterar a base gerencial ou as permissões do GitHub.
+
+## Aba Trello
+
+O painel pode abrir no [Trello](https://redenacional-enaju-cnj.github.io/Painel_projetos/#trello). No quadro, use **Menu → Imprimir, exportar e compartilhar → Exportar como JSON**. Na aba Trello do painel, selecione **Importar JSON do Trello**. A aba mostra indicadores, listas, responsáveis, datas e links. Quando o título contém um número acompanhado no painel, é possível abrir o respectivo registro SEI.
+
+A importação é separada da carteira do painel. O arquivo é lido somente na memória da página, sem upload, persistência, sincronização com a API do Trello ou envio ao GitHub. Recarregue uma nova exportação para atualizar a leitura. Nenhuma informação do quadro deve ser adicionada ao repositório público.
